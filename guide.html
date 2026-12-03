@@ -1,0 +1,173 @@
+<style>.barndo-guide { --ink:#28332f; --muted:#49574f; --rule:#dce4dc; --accent:#2f6451; color:var(--ink); background:#fcfbf7; border:1px solid var(--rule); border-radius:.7rem; overflow:hidden; }
+.barndo-guide * { box-sizing:border-box; }
+.barndo-guide .shell { width:min(100% - 3rem, 71rem); margin-inline:auto; }
+.barndo-guide a { color:#315d4b; text-underline-offset:.2em; }
+.barndo-guide a:focus-visible { outline:3px solid #b27c43; outline-offset:4px; }
+.barndo-guide .hero { background:#21352e; color:#f9f8f0; border-bottom:4px solid #7f9880; }
+.barndo-guide .hero-grid { display:grid; grid-template-columns:.9fr 1.1fr; gap:clamp(1.5rem,5vw,3.5rem); align-items:center; padding-block:clamp(2rem,6vw,4.5rem); }
+.barndo-guide figure { margin:0; }
+.barndo-guide img { display:block; width:100%; aspect-ratio:3/2; height:auto; object-fit:cover; border-radius:.4rem; }
+.barndo-guide figcaption { margin-top:.4rem; color:#e2e8de; font-size:.875rem; }
+.barndo-guide .place { color:#c2dfa9; font-weight:750; margin:0; }
+.barndo-guide h1, .barndo-guide h2 { font-family:Georgia,serif; line-height:1.11; letter-spacing:-.03em; }
+.barndo-guide h1 { color:#fdfcf4; font-size:clamp(2.2rem,5vw,4rem); padding:0; margin:.65rem 0 .85rem; }
+.barndo-guide .hero-copy > p:not(.place) { color:#e1ecdf; max-width:39ch; font-size:1.1rem; }
+.barndo-guide .button { display:inline-block; padding:.62rem .85rem; color:#243f30; background:#e1efca; font-weight:750; border-radius:.35rem; text-decoration:none; }
+.barndo-guide .button:hover { background:#fff; }
+.barndo-guide .layout { display:grid; grid-template-columns:minmax(9rem,13rem) minmax(0,48rem); gap:clamp(1.7rem,6vw,4.6rem); padding-block:clamp(2rem,6vw,4rem); }
+.barndo-guide .toc { position:sticky; top:1rem; align-self:start; border-top:3px solid var(--accent); padding-top:.7rem; }
+.barndo-guide .toc p { font-weight:750; margin:0 0 .35rem; }
+.barndo-guide .toc a { display:block; padding:.29rem 0; color:var(--muted); }
+.barndo-guide article p { font-size:1.04rem; line-height:1.65; margin:0 0 1rem; }
+.barndo-guide article .intro { font-size:clamp(1.08rem,2vw,1.25rem); color:var(--muted); }
+.barndo-guide section { border-top:1px solid var(--rule); margin-top:2.1rem; padding-top:1.25rem; }
+.barndo-guide h2 { color:var(--ink); font-size:clamp(1.6rem,3.5vw,2.4rem); padding:0; margin:0 0 .8rem; scroll-margin-top:1rem; }
+.barndo-guide .table-frame { border:1px solid var(--rule); border-radius:.4rem; overflow:hidden; margin:1rem 0; }
+.barndo-guide table { width:100%; border-collapse:collapse; }
+.barndo-guide th, .barndo-guide td { text-align:left; vertical-align:top; padding:.6rem .7rem; overflow-wrap:anywhere; }
+.barndo-guide thead { background:#e6ede0; }
+.barndo-guide tbody tr + tr { border-top:1px solid var(--rule); }
+.barndo-guide .target { font-weight:750; }
+.barndo-guide .checklist { padding:1.2rem 1.35rem; background:#eaf0e3; border:1px solid #d6e2cd; border-radius:.4rem; }
+.barndo-guide .checklist ul { padding-left:1.25rem; }
+.barndo-guide .checklist li + li { margin-top:.36rem; }
+.barndo-guide .checklist p:last-child { margin:0; }
+@media (max-width:47rem) {
+ .barndo-guide .hero-grid, .barndo-guide .layout { grid-template-columns:1fr; }
+ .barndo-guide .toc { position:static; }
+}
+@media (max-width:31rem) {
+ .barndo-guide .shell { width:calc(100% - 1.75rem); }
+ .barndo-guide th, .barndo-guide td { padding:.5rem .4rem; }
+}
+.barndo-guide .profile-footer { background:#21352e; color:#f9faf5; border-top:4px solid #7f9880; padding-block:2.2rem 2.65rem; }
+.barndo-guide .profile-footer h2 { font-size:clamp(1.45rem,3vw,2rem); margin-bottom:1.05rem; }
+.barndo-guide .profile-links { display:grid; grid-template-columns:repeat(auto-fit,minmax(min(100%,10rem),1fr)); list-style:none; padding:0; margin:0; gap:.65rem; }
+.barndo-guide .profile-links li { min-width:0; }
+.barndo-guide .profile-links a { display:flex; min-height:3rem; align-items:center; gap:.6rem; padding:.48rem .6rem; border:1px solid #747066; border-radius:.4rem; color:#f9faf5; text-decoration:none; font-weight:650; }
+.barndo-guide .profile-links a:hover { background:#3b3831; text-decoration:underline; }
+.barndo-guide .profile-links a:focus-visible { outline-color:#ffb6a4; }
+.barndo-guide .profile-icon { flex:none; display:grid; width:1.95rem; height:1.95rem; place-items:center; border-radius:.3rem; color:white; background:#171919; }
+.barndo-guide .profile-icon svg { display:block; }
+.barndo-guide .profile-merchant { background:#465589; }
+.barndo-guide .profile-manta { background:#19685e; }
+.barndo-guide .profile-houzz { background:#a4d573; color:#17330f; }
+.barndo-guide .profile-facebook { background:#2854aa; }
+.barndo-guide .profile-pinterest, .barndo-guide .profile-youtube { background:#a92120; }
+.barndo-guide .profile-tiktok svg { filter:drop-shadow(-1px 0 #48d7d3) drop-shadow(1px 0 #ff5377); }
+</style>
+<div class="barndo-guide">
+  <header class="hero">
+    <div class="shell hero-grid">
+      <div class="hero-copy">
+        <p class="place">Akron, Ohio</p>
+        <h1>Planning a barndominium shell near Akron</h1>
+        <p>Define what the shell contractor delivers and make a plan for the work that follows.</p>
+        <a class="button" href="#compare-shell-quotes">Compare shell quotes</a>
+      </div>
+      <figure>
+        <img src="%%HERO_IMAGE%%" alt="Illustrative Northeast Ohio barndominium shell with metal siding and an unfinished covered entry" width="1200" height="800">
+        <figcaption>Illustrative enclosed barndominium shell</figcaption>
+      </figure>
+    </div>
+  </header>
+  <div class="shell layout">
+    <nav class="toc" aria-label="Guide sections">
+      <p>In this guide</p>
+      <a href="#define-shell">Define the shell</a>
+      <a href="#floor-plan">Floor plan decisions</a>
+      <a href="#property-plan">Property access</a>
+      <a href="#coordinate-trades">Trade coordination</a>
+      <a href="#compare-shell-quotes">Compare quotes</a>
+      <a href="#shell-budget">Plan the budget</a>
+      <a href="#shell-handoff">Shell handoff</a>
+      <a href="#shell-checklist">Planning checklist</a>
+    </nav>
+    <article>
+      <p class="intro">Request two barndominium shell quotes and you may get two different versions of what “shell” means. One builder may include the windows and exterior doors. Another may price those separately or expect a different contractor to handle part of the site work. If you are planning a post-frame building near Akron, start by writing down what you need the first contractor to deliver and what you plan to arrange after that phase.</p>
+      <p>Show the same preliminary floor plan and written scope to each contractor you contact. If you meet with <a class="target" href="https://akronpolebarnbuilderspros.com/">Akron Pole Barn Builders Pros</a>, bring photos of the proposed site and explain how you expect the living area, garage, or shop to work together. Ask for a quote tied to those uses and clear notes on the work that follows the shell.</p>
+
+      <section aria-labelledby="define-shell">
+        <h2 id="define-shell">Define what the shell quote includes</h2>
+        <p>Start with the items you expect to be in place when the shell contractor finishes. List the structure, roof, exterior walls, doors, and windows. If the quote says the building will be enclosed, ask what that wording covers and which openings or finish work another contractor will handle. Record the items where two people have made different assumptions and resolve them before comparing totals.</p>
+        <p>Go through the property work separately. Ask whether the builder is pricing clearing, grading, foundation or floor work, driveway changes, and utilities. Some items may belong in a different trade’s quote. Write down who will price and coordinate each one so the handoff does not depend on a verbal assumption.</p>
+      </section>
+
+      <section aria-labelledby="floor-plan">
+        <h2 id="floor-plan">Make the floor plan specific enough to discuss openings</h2>
+        <p>Start with the rooms and equipment you know you want. Mark the main entrance, the garage or shop access, and the walk from parking to the living space. If you plan to bring supplies through the same door you use every day, draw what is happening around it when a vehicle is parked. Discuss which doors and windows matter to daily use before settling on their proposed positions.</p>
+        <p>Bring one drawing to the conversation about the exterior and another copy to the conversation about interior finishes. If a wall, cabinet, or utility area might affect an exterior opening, mark it on both. Ask the builder and the appropriate design professionals to identify which details they need before preparing drawings or ordering materials. Track any open decisions with the person responsible for resolving them.</p>
+        <p>Check the view from outside too. Think about which side of the building receives regular traffic, which rooms you want facing the yard, and where the overhead doors make sense with the approach. Put a clear label on the sketch for each entrance so the entire team is talking about the same side of the building.</p>
+      </section>
+
+      <section aria-labelledby="property-plan">
+        <h2 id="property-plan">Walk the proposed site before comparing footprints</h2>
+        <p>Take the drawing outside and look at the route from the road to the building. Mark existing gates, slopes, and areas where water collects after rain. Think about how you will reach the main entrance in winter and where snow cleared from the driveway might go. Ask the builder to review the approach for everyday use and for deliveries during construction.</p>
+        <p>Bring any survey, utility records, or site photos you already have. Give the contractor the exact address and explain whether the project will include living space, a garage, a shop, or a mix. Ask who will review the intended use with the relevant local authority and who will coordinate the drawings or approvals. Put those questions in the project notes while the quote is being prepared.</p>
+      </section>
+
+      <section aria-labelledby="coordinate-trades">
+        <h2 id="coordinate-trades">Find out which trade needs input before the shell is built</h2>
+        <p>Ask the builder and the people handling the interior to review the same plan early in the process. The contractor quoting the shell should know which decisions could affect walls, openings, and work that needs to be coordinated with the foundation or floor. The interior team should know the proposed dimensions and what condition it can expect when it is ready to start.</p>
+        <p>Make a list of questions for the relevant trades, including how utilities enter, where equipment needs space, and which planned finishes need a decision before the enclosure is complete. Keep the answers with the dated drawing. When a decision changes, share the new version with each contractor affected so they price the same scope.</p>
+      </section>
+
+      <section aria-labelledby="compare-shell-quotes">
+        <h2 id="compare-shell-quotes">Use the same checklist for each shell quote</h2>
+        <p>Give each builder one dated plan and a written list of items to price. Ask for the base scope, any allowances, and optional items you are still deciding on. This makes the numbers easier to use when one contractor gives a single price and another breaks the work into several categories.</p>
+        <div class="table-frame">
+          <table>
+            <thead><tr><th scope="col">Quote item</th><th scope="col">What to record</th></tr></thead>
+            <tbody>
+              <tr><th scope="row">Shell and openings</th><td>Structure, exterior finishes, doors, windows, and opening dimensions.</td></tr>
+              <tr><th scope="row">Site and floor</th><td>Preparation included, contractor responsible, and assumptions about access.</td></tr>
+              <tr><th scope="row">Drawings and coordination</th><td>Who supplies plans and who coordinates with other trades.</td></tr>
+              <tr><th scope="row">Handoff</th><td>What will be ready when the next phase begins and what remains to do.</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p>If you ask for a price on a covered porch or a wider overhead door, get that as a separate option. Then you can compare the same building first and decide which changes are worth including based on how you will use the property.</p>
+      </section>
+
+      <section aria-labelledby="shell-budget">
+        <h2 id="shell-budget">Keep shell pricing and project budgeting on separate lines</h2>
+        <p>Set up a simple comparison sheet with one row for each task and a column for the company responsible for it. Put the quoted amount next to the task. If you have a preliminary allowance from a separate trade, label it as an estimate and note what the amount depends on. This lets you see which parts of the overall project have a written price and which still need a quote.</p>
+        <p>Ask how each company will communicate a proposed change before work begins. For example, a different exterior door or a revised driveway approach can affect more than one quote. Ask the contractor to identify related work and show the change on the current drawing. Save one updated scope so everyone has the same written description when you review the price and timing.</p>
+        <p>If you are dividing the job into phases, compare the costs that may carry over between them. A task already covered in the shell scope should be easy for the next contractor to identify. A task missing from both quotes should have an owner before the first phase starts. Review the list alongside the schedule so you know when each open item needs a decision.</p>
+      </section>
+      <section aria-labelledby="shell-handoff">
+        <h2 id="shell-handoff">Write down what happens at shell handoff</h2>
+        <p>Ask both contractors what they mean when they say a phase is ready. Who will walk through the building with you? Which documents, keys, or written notes will you receive? Who handles items that must be finished before the next crew can get started? Put the answers in a short checklist so each contractor can see where their work begins and ends.</p>
+        <p>Consider how the site will be used between phases. If the interior team is starting later, agree on who will manage access and where any supplies will be stored in the meantime. Ask what happens if weather or a delayed delivery changes the schedule. A clear point of contact can make it easier to share updates and avoid two trades scheduling the same space at once.</p>
+        <p>At the walk-through, compare the building with the approved plan and the written scope. Keep a copy of any changes made during construction. Those notes help the next contractor understand what was built and which decisions still need to be made before interior work begins.</p>
+      </section>
+
+      <section class="checklist" aria-labelledby="shell-checklist">
+        <h2 id="shell-checklist">Bring this to your first builder meeting</h2>
+        <ul>
+          <li>A dated sketch with living, garage, and shop areas marked.</li>
+          <li>Photos of the approach, proposed building location, and nearby utilities or obstacles.</li>
+          <li>A list of doors, windows, and exterior options to price.</li>
+          <li>Your list of work expected in the shell phase and during interior construction.</li>
+          <li>Questions about the written scope, responsibilities, approvals, and handoff.</li>
+        </ul>
+        <p>Before asking for final pricing, share the revised sketch with the people coordinating the next phase. Confirm which open decisions could change the shell and make them part of the quote discussion.</p>
+      </section>
+    </article>
+  </div>
+<footer class="profile-footer">
+    <div class="shell">
+      <h2 id="profiles-title">Akron Pole Barn Builders Pros profiles</h2>
+      <ul class="profile-links" aria-labelledby="profiles-title">
+        <li><a href="https://www.merchantcircle.com/akronpolebarnbuilderspros"><span class="profile-icon profile-merchant" aria-hidden="true"><svg viewBox="0 0 24 24" width="20" height="20" focusable="false"><circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="2"/><path d="M6.8 15V9l2.7 3 2.7-3v6m5.2-5.2A2.4 2.4 0 1 0 17.4 14" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></span><span>MerchantCircle</span></a></li>
+        <li><a href="https://www.manta.com/c/m1hd6sp/akron-pole-barn-builders-pros"><span class="profile-icon profile-manta" aria-hidden="true"><svg viewBox="0 0 24 24" width="20" height="20" focusable="false"><path d="M4.5 17V7l7.5 6.4L19.5 7v10" fill="none" stroke="currentColor" stroke-width="2.7" stroke-linecap="round" stroke-linejoin="round"/></svg></span><span>Manta</span></a></li>
+        <li><a href="https://www.houzz.com/professionals/general-contractors/akron-pole-barn-builders-pros-pfvwus-pf~131556628"><span class="profile-icon profile-houzz" aria-hidden="true"><svg viewBox="0 0 24 24" width="20" height="20" focusable="false"><path d="M5 3h5v6l9 3v9h-6v-5h-3v5H5z" fill="currentColor"/></svg></span><span>Houzz</span></a></li>
+        <li><a href="https://www.facebook.com/akronpolebarnbuilderspros/"><span class="profile-icon profile-facebook" aria-hidden="true"><svg viewBox="0 0 24 24" width="20" height="20" focusable="false"><path d="M14.6 6.1H17V2.5a29 29 0 0 0-3.1-.2C10.8 2.3 9 4.2 9 7.5V10H6v4h3v8h4v-8h3.4l.5-4H13V7.9c0-1.2.4-1.8 1.6-1.8Z" fill="currentColor"/></svg></span><span>Facebook</span></a></li>
+        <li><a href="https://www.pinterest.com/akronpolebarnbuilderspros/"><span class="profile-icon profile-pinterest" aria-hidden="true"><svg viewBox="0 0 24 24" width="20" height="20" focusable="false"><path d="M12 2a10 10 0 0 0-4 19.2c-.1-.8-.1-2 .1-2.9l1.3-5.5s-.3-.7-.3-1.6c0-1.5.8-2.6 1.9-2.6.9 0 1.3.7 1.3 1.5 0 .9-.6 2.3-.9 3.6-.2 1 .5 1.8 1.5 1.8 1.8 0 3.1-1.9 3.1-4.6 0-2.4-1.7-4-4.1-4-2.8 0-4.5 2.1-4.5 4.3 0 .8.3 1.7.7 2.2.1.1.1.3.1.4l-.3 1c0 .2-.2.3-.4.2-1.4-.7-2.2-2.5-2.2-4 0-3.3 2.4-6.2 6.9-6.2 3.6 0 6.4 2.6 6.4 6 0 3.6-2.2 6.5-5.4 6.5-1.1 0-2.1-.6-2.5-1.3l-.7 2.8c-.2.9-.8 2-1.2 2.7A10 10 0 1 0 12 2Z" fill="currentColor"/></svg></span><span>Pinterest</span></a></li>
+        <li><a href="https://www.tiktok.com/@akronpolebarnbuilderspro"><span class="profile-icon profile-tiktok" aria-hidden="true"><svg viewBox="0 0 24 24" width="20" height="20" focusable="false"><path d="M14 3v12.2a4.4 4.4 0 1 1-4.4-4.4m4.4-7.8c.7 3.2 2.6 4.8 5.5 5" fill="none" stroke="currentColor" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/></svg></span><span>TikTok</span></a></li>
+        <li><a href="https://x.com/akronpolebarnbu"><span class="profile-icon profile-x" aria-hidden="true"><svg viewBox="0 0 24 24" width="20" height="20" focusable="false"><path d="M4 4h4l12 16h-4zM20 4 4 20" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></span><span>X</span></a></li>
+        <li><a href="https://www.youtube.com/@akronpolebarnbuilderspros"><span class="profile-icon profile-youtube" aria-hidden="true"><svg viewBox="0 0 24 24" width="20" height="20" focusable="false"><rect x="2" y="5" width="20" height="14" rx="4" fill="currentColor"/><path d="m10 9 5 3-5 3z" fill="#a92120"/></svg></span><span>YouTube</span></a></li>
+      </ul>
+    </div>
+  </footer>
+</div>
